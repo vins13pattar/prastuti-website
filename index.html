@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <meta
+      name="description"
+      content="Prastuti brings live translated audio and captions to classrooms, training rooms, and presentations through the browser."
+    />
+    <meta name="author" content="Prastuti contributors" />
+    <meta
+      name="keywords"
+      content="Prastuti, live translation, Indian languages, classroom captions, translated audio, open source"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Prastuti | Live language access" />
+    <meta
+      property="og:description"
+      content="Speak once. Everyone understands through live translated audio and captions."
+    />
+    <meta
+      property="og:url"
+      content="https://vins13pattar.github.io/prastuti-website/"
+    />
+    <meta
+      property="og:image"
+      content="https://vins13pattar.github.io/prastuti-website/images/prastuti-classroom.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Prastuti | Live language access" />
+    <meta
+      name="twitter:description"
+      content="Live translated audio and captions for every room."
+    />
+    <meta
+      name="twitter:image"
+      content="https://vins13pattar.github.io/prastuti-website/images/prastuti-classroom.jpg"
+    />
+    <link rel="canonical" href="https://vins13pattar.github.io/prastuti-website/" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%site.webmanifest" />
+    <title>Prastuti | Live language access for every room</title>
+    <script>
+      ;(() => {
+        const storedTheme = localStorage.getItem("prastuti-theme")
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)",
+        ).matches
+        document.documentElement.classList.toggle(
+          "dark",
+          storedTheme ? storedTheme === "dark" : prefersDark,
+        )
+      })()
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Prastuti",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "Live translated audio and captions for classrooms, training rooms, and presentations.",
+        "url": "https://vins13pattar.github.io/prastuti-website/",
+        "codeRepository": "https://github.com/vins13pattar/prastuti-website"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

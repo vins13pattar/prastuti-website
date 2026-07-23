@@ -1,0 +1,16 @@
+{
+  "name": "Prastuti",
+  "short_name": "Prastuti",
+  "description": "Live language access for every room.",
+  "start_url": "/prastuti-website/",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#c6532e",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
