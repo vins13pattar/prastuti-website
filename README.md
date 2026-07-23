@@ -2,6 +2,8 @@
 
 Public product website for Prastuti, deployed as a static site on GitHub Pages.
 
+Live site: [vinodspattar.in/prastuti-website](https://vinodspattar.in/prastuti-website/)
+
 ## Stack
 
 - React 19 and TypeScript

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vins13pattar.github.io/prastuti-website/sitemap.xml
+Sitemap: https://vinodspattar.in/prastuti-website/sitemap.xml
