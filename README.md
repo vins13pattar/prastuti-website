@@ -42,5 +42,4 @@ the static artifact, and deploys `dist`.
 
 ## License
 
-No source license has been selected yet. The repository is publicly readable,
-but reuse rights are not granted until a `LICENSE` file is added.
+Licensed under the [MIT License](LICENSE).

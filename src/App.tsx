@@ -36,7 +36,7 @@ const repositoryUrl = "https://github.com/vins13pattar/prastuti-website"
 const baseUrl = import.meta.env.BASE_URL
 
 const navigation = [
-  { label: "Product", href: "#product" },
+  { label: "Vision", href: "#product" },
   { label: "Architecture", href: "#architecture" },
   { label: "Credits", href: "#credits" },
   { label: "Open source", href: "#open-source" },
@@ -125,7 +125,7 @@ function SiteHeader() {
               <SheetHeader>
                 <SheetTitle>Prastuti</SheetTitle>
                 <SheetDescription>
-                  Live language access for every room.
+                  India-first presentation translation.
                 </SheetDescription>
               </SheetHeader>
               <nav className="mobile-nav" aria-label="Mobile navigation">
@@ -153,19 +153,20 @@ function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-copy">
-        <p className="eyebrow">Live language access for every room</p>
+        <p className="eyebrow">India-first presentation translation</p>
         <h1>
-          Speak once.
-          <span>Everyone understands.</span>
+          One presentation.
+          <span>Many languages.</span>
         </h1>
         <p className="hero-summary">
-          Live translated audio and captions for classrooms, training rooms,
-          and presentations, delivered through the browser.
+          Prastuti is being developed as an open-source product for delivering
+          translated captions and shared audio to attendee phones, starting
+          with Kannada, English, Hindi, and Telugu.
         </p>
         <div className="hero-actions">
           <Button asChild size="lg" className="primary-cta">
             <a href="#product">
-              Explore product
+              Read the product vision
               <ArrowRightIcon weight="bold" />
             </a>
           </Button>
@@ -204,24 +205,26 @@ function ProductStory() {
         />
       </div>
       <div className="story-copy">
-        <h2>A room should not lose meaning in translation.</h2>
+        <h2>Built for multilingual technical learning in India.</h2>
         <p>
-          Prastuti helps a presenter reach multilingual audiences without
-          receiver hardware, attendee accounts, or one AI stream per person.
+          The first use case is a trainer who speaks Kannada with English
+          technical terms while learners follow in Kannada, English, Hindi, or
+          Telugu. The intended attendee experience needs only a browser, phone,
+          and headphones.
         </p>
         <div className="story-points">
           <div>
             <SubtitlesIcon weight="duotone" />
             <p>
-              Source and translated captions stay visible when the room or
-              network gets difficult.
+              Captions appear first so useful text does not wait for
+              synthesized speech.
             </p>
           </div>
           <div>
             <HeadphonesIcon weight="duotone" />
             <p>
-              Attendees choose a language and listen through their own phone
-              and headphones.
+              One shared audio channel per language avoids generating a
+              separate translation for every attendee.
             </p>
           </div>
         </div>
@@ -234,17 +237,17 @@ function ProductFlow() {
   const stages = [
     {
       title: "Capture",
-      copy: "The presenter uses a laptop microphone or venue mixer.",
+      copy: "A presenter uses a laptop microphone or a cleaner venue mixer feed.",
       icon: MicrophoneStageIcon,
     },
     {
-      title: "Translate",
-      copy: "Context, terminology, and code-switching shape each language.",
+      title: "Understand",
+      copy: "Slides, glossaries, prior segments, and code-switching inform the pipeline.",
       icon: TranslateIcon,
     },
     {
-      title: "Listen",
-      copy: "Shared audio and captions reach every attendee browser.",
+      title: "Deliver",
+      copy: "Each active language becomes one shared caption and audio channel.",
       icon: HeadphonesIcon,
     },
   ]
@@ -252,10 +255,11 @@ function ProductFlow() {
   return (
     <section className="flow section-shell motion-reveal">
       <div className="section-heading">
-        <h2>One presenter. Shared language channels.</h2>
+        <h2>One source. One shared channel per language.</h2>
         <p>
-          Translation is generated once per active language, then delivered to
-          everyone who selected it.
+          The target architecture transcribes one presenter stream, generates
+          each requested language once, then fans it out to every listener who
+          selected that language.
         </p>
       </div>
       <ol className="flow-track">
@@ -282,10 +286,11 @@ function HardParts() {
   return (
     <section className="hard-parts section-shell motion-reveal">
       <div className="section-heading">
-        <h2>Built for the hard parts of real rooms.</h2>
+        <h2>What Prastuti is being designed to handle.</h2>
         <p>
           Indian code-switching, technical terms, noisy audio, and variable
-          connectivity are product requirements, not edge cases.
+          connectivity define the product requirements and the pilot
+          evaluation plan.
         </p>
       </div>
 
@@ -294,8 +299,8 @@ function HardParts() {
           <PresentationChartIcon weight="duotone" />
           <h3>Presentation context</h3>
           <p>
-            Slides and glossaries protect names, abbreviations, numbers, and
-            domain terms.
+            Planned slide and glossary ingestion protects names,
+            abbreviations, numbers, and domain terms.
           </p>
         </article>
 
@@ -306,15 +311,15 @@ function HardParts() {
           <TranslateIcon weight="duotone" />
           <h3>Indian code-switching</h3>
           <p>
-            Language evaluation starts with Kannada and English, then expands
-            through evidence.
+            Evaluation starts with Kannada and English technical speech, then
+            expands to Hindi and Telugu through measured pilot evidence.
           </p>
         </article>
 
         <article className="bento-room">
           <img
             src={`${baseUrl}images/prastuti-classroom.jpg`}
-            alt="A multilingual technical classroom using Prastuti"
+            alt="Concept image of a multilingual technical classroom"
             width="1536"
             height="1024"
             loading="lazy"
@@ -329,8 +334,8 @@ function HardParts() {
           <WifiHighIcon weight="duotone" />
           <h3>Variable networks</h3>
           <p>
-            Captions-only and low-bandwidth modes keep the session useful when
-            audio cannot.
+            Planned captions-only and low-bandwidth modes provide a fallback
+            when translated audio cannot recover.
           </p>
         </article>
       </div>
@@ -347,11 +352,12 @@ function Credits() {
       </div>
       <div className="credits-copy">
         <CoinsIcon weight="duotone" />
-        <h2>Pay only for product usage.</h2>
+        <h2>Prepaid credits, without plans.</h2>
         <p>
-          No subscriptions or capacity plans. Organizers prepay into a wallet,
-          see the estimate before a session, and settle against actual metered
-          work.
+          The working prototype estimates session usage, models separate
+          365-day credit lots, and allocates the earliest-expiring credits
+          first. Real checkout, refunds, taxes, and public rates still require
+          provider and legal decisions.
         </p>
         <div className="credit-rules">
           <span>
@@ -375,24 +381,25 @@ function Architecture() {
       id="architecture"
     >
       <div className="architecture-copy">
-        <h2>Local by default. Serverless when deployed.</h2>
+        <h2>A working local prototype today.</h2>
         <p>
-          Product flows run without cloud accounts. PostgreSQL and Valkey are
-          optional for integration work, while production boundaries remain
-          provider-neutral.
+          The Next.js product slice runs with deterministic mocks and no cloud
+          accounts. It includes session setup, a live-console preview, credit
+          estimates, simulated top-ups, database schema, tests, and a local
+          smoke path.
         </p>
         <div className="architecture-signals">
           <span>
             <BracketsCurlyIcon weight="duotone" />
-            TypeScript application code
+            Next.js and TypeScript product slice
           </span>
           <span>
             <CloudArrowUpIcon weight="duotone" />
-            Compute scales down when idle
+            Infrastructure-free mock mode
           </span>
           <span>
             <ShieldCheckIcon weight="duotone" />
-            Managed secrets and scoped tokens
+            Optional PostgreSQL and Valkey
           </span>
         </div>
       </div>
@@ -423,10 +430,12 @@ function OpenSource() {
       id="open-source"
     >
       <GithubLogoIcon weight="duotone" />
-      <h2>Built in the open, with release discipline.</h2>
+      <h2>Open source, with the boundary documented.</h2>
       <p>
-        The public website source is available now. The product repository will
-        follow after its license, security, and governance checks are complete.
+        The website source is public under the MIT License. The product code
+        also carries an MIT License and is being prepared for public release
+        after the remaining repository settings and release checks are
+        complete.
       </p>
       <Button asChild size="lg" className="primary-cta">
         <a href={repositoryUrl}>
@@ -443,7 +452,7 @@ function SiteFooter() {
     <footer className="site-footer">
       <div className="footer-primary">
         <Brand />
-        <p>Live language access for classrooms, training, and presentations.</p>
+        <p>India-first presentation translation, beginning with technical learning.</p>
       </div>
       <div className="footer-links">
         <a href="#product">Product</a>
@@ -452,8 +461,9 @@ function SiteFooter() {
         <a href={repositoryUrl}>GitHub</a>
       </div>
       <p className="footer-note">
-        Prastuti is under active development. Production speech, payments, and
-        realtime integrations are not yet generally available.
+        Prastuti is under active development. The current build is a verifiable
+        prototype; live speech, realtime delivery, identity, uploads, and
+        payments are not implemented yet.
       </p>
     </footer>
   )
